@@ -1,4 +1,5 @@
 # attio-mcp-server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/hmk/attio-mcp-server)](https://archestra.ai/mcp-catalog/hmk__attio-mcp-server)
 
 This is an MCP server for [Attio](https://attio.com/), the AI-native CRM. It allows mcp clients (like Claude) to connect to the Attio API.
 
