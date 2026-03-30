@@ -33,6 +33,10 @@ This is expected to be a *bearer token* which means you can get one through the 
   }
 }
 ```
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hmk-attio-mcp-server).
+
 ## Development
 
 ### Prerequisites
